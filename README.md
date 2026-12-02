@@ -1,6 +1,6 @@
 # Repuestos Eléctricos Para Vehículos Multimarcas
 
-Catálogo digital de repuestos eléctricos automotrices para venta al público con inventario, filtros por vehículo, cotización directa por WhatsApp y panel de administración integrado.
+Catálogo digital de repuestos eléctricos automotrices para venta al público con inventario, filtros por vehículo, cotización directa por WhatsApp y panel de administración integrado...
 
 ## Características
 - **Catálogo interactivo:** Búsqueda rápida por código de parte, nombre, marca y modelo de vehículo.
